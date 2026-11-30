@@ -1,0 +1,14 @@
+node_modules
+dist
+.env
+.env.local
+*.local
+.vitest
+.idea
+.DS_Store
+.env.*
+!.env.example
+# Obsolete screenshots (clipped headless render; scripted-fixture render with a non-real source badge)
+docs/screenshots/landing-mobile.png
+docs/screenshots/fixture-feedback-mobile-390.png
+.env.local
